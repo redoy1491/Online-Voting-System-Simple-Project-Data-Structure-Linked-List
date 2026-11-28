@@ -1,0 +1,10 @@
+*.exe
+*.out
+*.o
+*.obj
+bin/
+obj/
+*.layout
+.vscode/
+.DS_Store
+Thumbs.db
